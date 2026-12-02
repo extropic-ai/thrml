@@ -2,6 +2,7 @@ import importlib.metadata
 
 from . import models as models
 from .backends import JaxBackend as JaxBackend
+from .backends import PackedIsingBackend as PackedIsingBackend
 from .backends import SamplingBackend as SamplingBackend
 from .block_management import Block as Block
 from .block_management import BlockSpec as BlockSpec
