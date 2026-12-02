@@ -136,7 +136,7 @@ def _packed_sweeps(
               1    0b110 & 0b010=2     +1      0.95 < 0.88 no       0b001
               2    0b110 & 0b100=4     +1      0.40 < 0.88 yes      0b101
         """
-        words = list(words)
+        words = words.copy()
         block_keys = jax.vmap(jax.random.split)(keys_t)
         for c, (node_biases, columns) in enumerate(tables):
             n = node_biases.shape[0]
